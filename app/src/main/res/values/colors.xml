@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="red">#FF0000</color>
+
+    <color name="colorNika">#FFFFFF</color>
+    <color name="colorBackground">#F3F3F3</color>
+    <color name="colorGrey">#1A2952</color>
+    <color name="nikagrey">#1A2952</color>
+    <color name="popUp">#000000</color>
+    <color name="my_spinner_text_color">#ffffff</color>
+    <!-- Progress wheel -->
+    <color name="progress_wheel_bar_green">#8db92e</color>
+    <color name="progress_wheel_bar_orange">#ff671b</color>
+    <color name="progress_wheel_bar_red">#d22a2f</color>
+
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#015db9</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="youcloudLogoColor">#23afe2</color>
+    <color name="youcloudDarkBlue">#0e7f9f</color>
+    <color name="youcloudButton">#ffffff</color>
+    <color name="youcloudButton1">#bababa</color>
+    <color name="DesertNightShop2Shop">#0A2645</color>
+    <color name="CamelOrange">#FAA225</color>
+    <color name="AreebaDarkBlue1">#131A39</color>
+    <color name="AreebaRed1">#FF0000</color>
+    <color name="AreebaGray">#1A2952</color>
+    <color name="AreebaGreen">#38BF26</color>
+    <color name="AreebaSkyBlue1">#2796FF</color>
+    <color name="AreebaDarkBlue">#132348</color>
+    <color name="AreebaRed">#F05123</color>
+    <color name="AreebaSkyBlue">#508DCA</color>
+    <color name="insta_pay_dark_blue">#23295E</color>
+    <color name="InstaPayYellow">#FEC83C</color>
+    <color name="insta_pay_gray">#1A2952</color>
+    <color name="procredit_red">#D40E14</color>
+    <color name="transactionjunction_darkcyan">#0082D9</color>
+    <color name="transactionjunction_cyan">#00C1FF</color>
+    <color name="transactionjunction_lightgrey">#E0E0E0</color>
+    <color name="transactionjunction_bluebg">#034EA2</color>
+</resources>

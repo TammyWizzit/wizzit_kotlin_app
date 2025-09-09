@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    android:gravity="center_horizontal|center_vertical"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/txtQRCode3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:autoLink="all"
+        android:clickable="true"
+        android:fontFamily="@font/jost_medium"
+        android:linksClickable="true"
+        android:text="Card Not Present Payment"
+        android:textAlignment="center"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#4E4E4F"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txtQRCode2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:autoLink="all"
+        android:clickable="true"
+        android:fontFamily="@font/jost_medium"
+        android:linksClickable="true"
+        android:text="Show the customer the QR code to scan. Customer must show receipt when they are done."
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#4E4E4F"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/imgQRCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/transparent_bg_bordered" />
+
+    <TextView
+        android:id="@+id/txtQRCodeError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:autoLink="all"
+        android:clickable="true"
+        android:linksClickable="true"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textSize="14sp" />
+
+    <android.widget.Button
+        android:id="@+id/btnCloseQRCode"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="20dp"
+        android:layout_weight="0"
+        android:background="@drawable/ic_button_primary_solid_fill"
+        android:fontFamily="@font/jost_bold"
+        android:text="DONE"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15dp"
+        android:textStyle="bold"
+        android:visibility="visible" />
+
+</LinearLayout>

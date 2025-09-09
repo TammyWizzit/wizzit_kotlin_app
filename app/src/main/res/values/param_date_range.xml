@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="date_range_array">
+        <item><font color="#ffffff ">Today</font></item>
+        <item>This Month</item>
+        <item>This Year</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+
+            <!-- Background item with corner radius -->
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/colorBackground"/>
+                    <corners android:radius="7dp"/>
+                </shape>
+            </item>
+
+            <!-- Icon item positioned on the right side with a left shift -->
+            <item
+                android:gravity="center|right"
+                android:width="15dp"
+                android:height="15dp"
+                android:drawable="@drawable/ic_arrow_down_3101"
+                android:layout_marginStart="145dp"/>
+
+        </layer-list>
+    </item>
+</selector>
+

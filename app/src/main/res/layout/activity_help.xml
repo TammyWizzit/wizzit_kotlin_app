@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#ffffff"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:id="@+id/stepHeader"
+        android:layout_width="308dp"
+        android:layout_height="90dp"
+        android:layout_gravity="center_horizontal"
+
+        android:layout_marginTop="95dp"
+        android:layout_weight="0"
+        android:background="#ffffff"
+        android:gravity="center_horizontal|center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/ivPopupMenu"
+            android:layout_width="27dp"
+            android:layout_height="27dp"
+            android:layout_weight="0"
+            android:clickable="false"
+            android:foregroundGravity="fill"
+            android:visibility="gone"
+            app:srcCompat="@drawable/nika_menu" />
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal|center_vertical"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"
+            android:layout_weight="0"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/nass_removebg_preview__2_" />
+
+        <ImageView
+            android:id="@+id/ivPopupMenu2"
+            android:layout_width="27dp"
+            android:layout_height="27dp"
+            android:layout_weight="0"
+            android:clickable="false"
+            android:foregroundGravity="fill"
+            android:textColor="#FFFFFF"
+            android:visibility="invisible" />
+
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/nd_floor_jo"
+        android:layout_width="328dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/karla"
+        android:gravity="center_horizontal|top"
+        android:lineSpacingExtra="1sp"
+        android:text="2nd floor Jouhayna business center 100m Street, Erbil, Iraq"
+        android:textColor="#1A2952"
+        android:textSize="18sp"
+        android:translationY="-0.65sp" />
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="78dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="0dp"
+        android:gravity="center_horizontal"> <!-- Added margin here -->
+
+        <TextView
+            android:id="@+id/some_id"
+            android:layout_width="86dp"
+            android:layout_height="60dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="40dp"
+            android:fontFamily="@font/eurostile"
+            android:paddingRight="2dp"
+            android:text="6662"
+            android:textColor="#1A2952"
+            android:textSize="29sp" />
+
+
+        <TextView
+            android:id="@+id/customer_se"
+            android:layout_width="82dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:fontFamily="@font/karla"
+            android:text="CUSTOMER SERVICE"
+            android:textColor="#1A2952" />
+
+        <TextView
+            android:id="@+id/customer_se2"
+            android:layout_width="15dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="top"
+            android:text="|" />
+
+        <TextView
+            android:id="@+id/info_nass_i"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/karla"
+            android:text="+964 750 900 0 900
+             support@nass.iq"
+            android:textColor="#1A2952" />
+    </TableRow>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginRight="20dp"
+        android:background="@drawable/rounded_background"
+        app:layout_constraintWidth_percent="0.9">
+
+
+        <!-- TableLayout with two TableRows and a divider line -->
+        <TableLayout
+            android:id="@+id/tableLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="0dp"
+            android:padding="20dp">
+
+            <!-- First TableRow -->
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:layout_weight="0.35"
+                    android:fontFamily="@font/karla"
+                    android:text="@string/merchantID"
+                    android:textColor="#1A2952"
+                    android:textSize="14sp"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <TextView
+                    android:id="@+id/txtMerchantID"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/karla"
+                    android:text="21423432135"
+                    android:textColor="#1A2952"
+                    android:textSize="12sp"
+                    android:textStyle="normal" />
+            </TableRow>
+
+
+            <!-- Divider Line -->
+            <View
+                android:layout_width="wrap_content"
+                android:layout_height="1dp"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="#AFAFAE" /> <!-- Adjust the color if needed -->
+
+            <!-- Second TableRow -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/textView5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:layout_weight="0.35"
+                    android:fontFamily="@font/karla"
+                    android:text="@string/terminalID"
+                    android:textColor="#1A2952"
+                    android:textSize="14sp"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <TextView
+                    android:id="@+id/txtTerminalID"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/karla"
+                    android:text="21423432135"
+                    android:textColor="#1A2952"
+                    android:textSize="12sp"
+                    android:textStyle="normal" />
+            </TableRow>
+        </TableLayout>
+
+    </RelativeLayout>
+
+    <TableRow
+        android:layout_width="328dp"
+        android:layout_height="84dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="40dp"> <!-- Keeping the top margin for the entire row -->
+
+        <ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="107dp"
+            android:layout_height="38dp"
+            android:layout_gravity="center_horizontal|center_vertical"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="0dp"
+            app:srcCompat="@drawable/pcidss" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            android:layout_gravity="center_horizontal|center_vertical"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+
+            app:srcCompat="@drawable/image__1_" />
+
+        <ImageView
+            android:id="@+id/imageView8"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            android:layout_gravity="center_horizontal|center_vertical"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+
+            app:srcCompat="@drawable/mastercard_visa" />
+    </TableRow>
+
+
+    <android.widget.Button
+        android:id="@+id/btnHelpClose"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="45dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="40dp"
+        android:layout_weight="0"
+        android:background="@drawable/ic_button_solid_fill"
+        android:fontFamily="@font/karla"
+        android:text="@string/close"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="15dp"
+        android:textStyle="bold" />
+
+
+</LinearLayout>

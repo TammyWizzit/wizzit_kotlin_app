@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="date_range_array">
+        <item>Sot</item>
+        <item>Një javë</item>
+        <item>Një muaj</item>
+        <item>Një vit</item>
+        <item>Me porosi</item>
+
+    </string-array>
+</resources>

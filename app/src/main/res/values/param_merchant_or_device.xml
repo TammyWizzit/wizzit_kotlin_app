@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="merchant_or_device_array">
+        <item>Device</item>
+        <item>Merchant</item>
+    </string-array>
+</resources>

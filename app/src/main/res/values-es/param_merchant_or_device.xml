@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="merchant_or_device_array">
+        <item>Transaksionet e pajises</item>
+        <item>Të gjitha transaksionet</item>
+        <item>Lista e terminaleve</item>
+    </string-array>
+</resources>
